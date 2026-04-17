@@ -1,0 +1,14 @@
+{
+  "name": "rainfall-oracle-node",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node sign_and_submit.js",
+    "auto": "node auto_report.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^5.7.2",
+    "axios": "^1.4.0"
+  }
+}
